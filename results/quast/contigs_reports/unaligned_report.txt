@@ -1,8 +1,0 @@
-All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
-
-Assembly                       ERR13193944_contigs  ERR13193945_contigs  ERR13194057_contigs
-# fully unaligned contigs      4                    2                    2                  
-Fully unaligned length         2175                 2879                 2015               
-# partially unaligned contigs  5                    10                   9                  
-Partially unaligned length     11679                26608                19960              
-# N's                          0                    0                    0                  
