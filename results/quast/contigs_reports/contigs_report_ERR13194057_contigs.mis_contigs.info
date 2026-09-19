@@ -1,0 +1,51 @@
+NODE_2_length_162352_cov_43.820829
+Extensive misassembly (relocation, inconsistency = 2716) between 159934 3697 and 162089 160057
+Extensive misassembly (inversion) between 162089 160057 and 162090 162352
+NODE_5_length_129833_cov_42.326222
+Extensive misassembly (relocation, inconsistency = 1008) between 127823 60449 and 129829 127824
+NODE_10_length_95359_cov_41.386456
+Extensive misassembly (relocation, inconsistency = 1358) between 65346 79213 and 79214 95359
+NODE_11_length_92550_cov_43.673252
+Extensive misassembly (relocation, inconsistency = 3448) between 1 71538 and 71569 92550
+NODE_12_length_86399_cov_40.420774
+Extensive misassembly (relocation, inconsistency = 3139) between 128 1682 and 1953 2481
+Extensive misassembly (relocation, inconsistency = -2585) between 1953 2481 and 2482 86399
+NODE_15_length_79040_cov_41.945826
+Extensive misassembly (relocation, inconsistency = 1358) between 15974 42 and 70757 15975
+NODE_19_length_68044_cov_45.958066
+Extensive misassembly (relocation, inconsistency = -4495) between 125 20105 and 24600 67919
+NODE_21_length_66546_cov_41.259820
+Extensive misassembly (relocation, inconsistency = 2719259) between 65521 185 and 65814 66546
+NODE_32_length_53268_cov_47.258049
+Extensive misassembly (relocation, inconsistency = 1358) between 788 126 and 53268 789
+NODE_35_length_48360_cov_40.044928
+Extensive misassembly (relocation, inconsistency = 2590561) between 39554 2 and 48360 39555
+NODE_36_length_45021_cov_40.461376
+Extensive misassembly (relocation, inconsistency = 1358) between 1 6032 and 6033 45021
+NODE_38_length_44454_cov_42.481873
+Extensive misassembly (relocation, inconsistency = 1358) between 38539 1 and 44454 38540
+NODE_40_length_40823_cov_45.756168
+Extensive misassembly (relocation, inconsistency = -5000) between 124 5227 and 10224 40823
+NODE_43_length_40475_cov_41.423045
+Extensive misassembly (relocation, inconsistency = -2584062) between 35993 1 and 40351 35994
+NODE_53_length_29699_cov_46.840897
+Extensive misassembly (relocation, inconsistency = 1358) between 1537 126 and 29699 1538
+NODE_56_length_28084_cov_33.153986
+Extensive misassembly (relocation, inconsistency = 1728) between 1 18369 and 18370 28084
+NODE_63_length_19878_cov_39.722394
+Extensive misassembly (relocation, inconsistency = 1358) between 1 10272 and 10273 19878
+NODE_65_length_18339_cov_48.053426
+Extensive misassembly (relocation, inconsistency = -3814298) between 1 803 and 804 18339
+NODE_94_length_4584_cov_50.193628
+Extensive misassembly (relocation, inconsistency = -6997) between 519 369 and 4460 1985
+NODE_123_length_1004_cov_42.915621
+Extensive misassembly (relocation, inconsistency = 265292) between 1 124 and 1004 125
+NODE_132_length_728_cov_49.928453
+Extensive misassembly (relocation, inconsistency = 172202) between 126 1 and 127 603
+Extensive misassembly (relocation, inconsistency = 172202) between 127 603 and 604 728
+NODE_133_length_711_cov_39.604452
+Extensive misassembly (relocation, inconsistency = 173906) between 1 586 and 711 587
+NODE_135_length_659_cov_35.287594
+Extensive misassembly (relocation, inconsistency = -175043) between 535 1 and 659 536
+NODE_141_length_567_cov_67.713636
+Extensive misassembly (inversion) between 1 126 and 445 127

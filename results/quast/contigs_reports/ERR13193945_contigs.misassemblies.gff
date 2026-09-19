@@ -1,0 +1,77 @@
+##gff-version 3
+NODE_2_length_132299_cov_21.272746	QUAST	possible_assembly_error	66294	66295	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -66165
+NODE_3_length_122988_cov_21.165176	QUAST	possible_assembly_error	61630	61631	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -61218
+NODE_4_length_102573_cov_21.817173	QUAST	possible_assembly_error	51200	51201	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -51029
+NODE_5_length_99289_cov_22.553774	QUAST	possible_assembly_error	49587	49588	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -49592
+NODE_6_length_96104_cov_22.491987	QUAST	possible_assembly_error	47960	47961	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -47960
+NODE_7_length_95651_cov_22.051426	QUAST	possible_assembly_error	47750	47751	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -47900
+NODE_8_length_93576_cov_20.224837	QUAST	possible_assembly_error	46641	46642	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -46639
+NODE_9_length_92503_cov_21.532826	QUAST	possible_assembly_error	46146	46147	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -28281
+NODE_10_length_90203_cov_22.518996	QUAST	possible_assembly_error	45014	45015	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -45190
+NODE_11_length_80198_cov_20.290261	QUAST	possible_assembly_error	63012	63013	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_11_length_80198_cov_20.290261	QUAST	possible_assembly_error	78775	78776	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -1577
+NODE_11_length_80198_cov_20.290261	QUAST	possible_assembly_error	79415	79416	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1121
+NODE_12_length_74046_cov_21.150536	QUAST	possible_assembly_error	36842	36843	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -37129
+NODE_13_length_72840_cov_22.325976	QUAST	possible_assembly_error	36355	36356	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -36562
+NODE_14_length_70297_cov_21.825093	QUAST	possible_assembly_error	35073	35074	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -35441
+NODE_15_length_70140_cov_21.392518	QUAST	possible_assembly_error	43197	47692	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -4495
+NODE_16_length_68488_cov_21.435573	QUAST	possible_assembly_error	30551	37938	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -37938
+NODE_18_length_64325_cov_20.137530	QUAST	possible_assembly_error	11532	11533	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1870
+NODE_20_length_51290_cov_21.211743	QUAST	possible_assembly_error	15114	15115	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_23_length_46346_cov_20.524865	QUAST	possible_assembly_error	23364	23365	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -22721
+NODE_24_length_45269_cov_20.207161	QUAST	possible_assembly_error	917	918	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_24_length_45269_cov_20.207161	QUAST	possible_assembly_error	22573	22574	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -21779
+NODE_24_length_45269_cov_20.207161	QUAST	possible_assembly_error	44352	44353	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_25_length_45198_cov_21.176038	QUAST	possible_assembly_error	616	617	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_28_length_44117_cov_20.573070	QUAST	possible_assembly_error	22135	22136	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -21985
+NODE_30_length_41394_cov_20.579471	QUAST	possible_assembly_error	583	584	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_30_length_41394_cov_20.579471	QUAST	possible_assembly_error	38161	38162	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_32_length_40642_cov_16.750770	QUAST	possible_assembly_error	12132	12850	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -1674
+NODE_32_length_40642_cov_16.750770	QUAST	possible_assembly_error	20461	20462	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -7332
+NODE_32_length_40642_cov_16.750770	QUAST	possible_assembly_error	27793	28511	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -1674
+NODE_34_length_40397_cov_23.448983	QUAST	possible_assembly_error	20275	20276	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -20122
+NODE_37_length_38628_cov_21.358434	QUAST	possible_assembly_error	14683	14684	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -1877749
+NODE_37_length_38628_cov_21.358434	QUAST	possible_assembly_error	20381	20382	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 5283
+NODE_39_length_37461_cov_20.216456	QUAST	possible_assembly_error	18585	18586	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -18586
+NODE_44_length_34315_cov_23.812986	QUAST	possible_assembly_error	17110	17111	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -17205
+NODE_47_length_32683_cov_21.818960	QUAST	possible_assembly_error	16274	16275	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -16498
+NODE_48_length_32587_cov_20.584036	QUAST	possible_assembly_error	476	477	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_51_length_31812_cov_18.243296	QUAST	possible_assembly_error	31284	31285	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_52_length_31576_cov_18.753167	QUAST	possible_assembly_error	739	740	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_54_length_31214_cov_21.960786	QUAST	possible_assembly_error	20788	20819	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 3448
+NODE_59_length_29629_cov_23.005042	QUAST	possible_assembly_error	14728	14729	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -14901
+NODE_60_length_29599_cov_23.526760	QUAST	possible_assembly_error	1487	1488	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_62_length_27450_cov_21.926972	QUAST	possible_assembly_error	13646	13647	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -13804
+NODE_64_length_26913_cov_20.844537	QUAST	possible_assembly_error	13365	13366	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -13364
+NODE_69_length_24845_cov_23.064317	QUAST	possible_assembly_error	7059	7060	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 2590561
+NODE_70_length_24723_cov_23.789905	QUAST	possible_assembly_error	2973	3096	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 2716
+NODE_73_length_23188_cov_22.940375	QUAST	possible_assembly_error	11726	11727	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -11462
+NODE_74_length_23031_cov_22.253594	QUAST	possible_assembly_error	462	463	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_80_length_21209_cov_22.114897	QUAST	possible_assembly_error	10647	10648	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -10562
+NODE_94_length_18735_cov_20.925555	QUAST	possible_assembly_error	9518	9519	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -9216
+NODE_95_length_18695_cov_21.833333	QUAST	possible_assembly_error	9559	9560	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_97_length_18136_cov_20.074976	QUAST	possible_assembly_error	12158	12159	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_113_length_15372_cov_21.213338	QUAST	possible_assembly_error	355	356	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_118_length_13811_cov_20.665939	QUAST	possible_assembly_error	13518	13519	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_119_length_13629_cov_21.647875	QUAST	possible_assembly_error	6860	6861	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -6733
+NODE_122_length_13568_cov_18.692165	QUAST	possible_assembly_error	7810	7811	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1358
+NODE_143_length_9810_cov_20.614507	QUAST	possible_assembly_error	9535	9536	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_155_length_8447_cov_23.109319	QUAST	possible_assembly_error	4159	4160	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -2239
+NODE_157_length_8243_cov_23.481141	QUAST	possible_assembly_error	4076	4077	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -4092
+NODE_179_length_5665_cov_23.878669	QUAST	possible_assembly_error	2776	2777	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -2776
+NODE_188_length_4803_cov_20.527507	QUAST	possible_assembly_error	2476	2477	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -2327
+NODE_193_length_4324_cov_21.935955	QUAST	possible_assembly_error	303	304	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_194_length_4184_cov_22.472121	QUAST	possible_assembly_error	1928	1929	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_194_length_4184_cov_22.472121	QUAST	possible_assembly_error	2283	2554	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 3139
+NODE_234_length_1282_cov_25.082158	QUAST	possible_assembly_error	787	788	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_236_length_1263_cov_8.607926	QUAST	possible_assembly_error	1192	1193	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 5195
+NODE_237_length_1247_cov_33.644444	QUAST	possible_assembly_error	548	549	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_241_length_1215_cov_24.467487	QUAST	possible_assembly_error	74	75	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is -175043
+NODE_245_length_1080_cov_15.072782	QUAST	possible_assembly_error	77	105	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_252_length_945_cov_20.296083	QUAST	possible_assembly_error	871	872	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 265298
+NODE_253_length_939_cov_16.801624	QUAST	possible_assembly_error	72	73	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 2289
+NODE_255_length_934_cov_23.380397	QUAST	possible_assembly_error	602	856	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 1628847
+NODE_261_length_802_cov_19.195862	QUAST	possible_assembly_error	730	731	.	.	.	Name=Extensive misassembly;type=inversion
+NODE_277_length_626_cov_85.500911	QUAST	possible_assembly_error	74	75	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 172202
+NODE_277_length_626_cov_85.500911	QUAST	possible_assembly_error	551	552	.	.	.	Name=Extensive misassembly;type=relocation;Note=inconsistency is 172202
+NODE_280_length_570_cov_22.320487	QUAST	possible_assembly_error	500	501	.	.	.	Name=Extensive misassembly;type=inversion

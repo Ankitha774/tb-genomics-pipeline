@@ -1,0 +1,23 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                     ERR13193944_contigs  ERR13193945_contigs  ERR13194057_contigs
+# misassemblies              38                   76                   27                 
+  # contig misassemblies     38                   76                   27                 
+    # c. relocations         33                   58                   25                 
+    # c. translocations      0                    0                    0                  
+    # c. inversions          5                    18                   2                  
+  # scaffold misassemblies   0                    0                    0                  
+    # s. relocations         0                    0                    0                  
+    # s. translocations      0                    0                    0                  
+    # s. inversions          0                    0                    0                  
+# misassembled contigs       33                   66                   24                 
+Misassembled contigs length  1686865              2449361              1156777            
+# local misassemblies        7                    12                   12                 
+# scaffold gap ext. mis.     0                    0                    0                  
+# scaffold gap loc. mis.     0                    0                    0                  
+# unaligned mis. contigs     1                    0                    1                  
+# mismatches                 631                  2065                 1745               
+# indels                     188                  380                  306                
+    # indels (<= 5 bp)       137                  264                  204                
+    # indels (> 5 bp)        51                   116                  102                
+Indels length                3986                 6564                 5511               

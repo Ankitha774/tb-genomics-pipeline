@@ -1,0 +1,17 @@
+Genomic features of type "ANY" loaded: 8407
+reference chromosomes:
+	NC_000962.3 (total length: 4411532 bp, total length without N's: 4411532 bp, maximal covered length: 4323242 bp)
+
+total genome size: 4411532
+
+gap min size: 50
+partial gene/operon min size: 100
+
+
+
+assembly                 | genome    | duplication | gaps      | genes     | partial   | operons   | partial   |
+                         | fraction  | ratio       | number    |           | genes     |           | operons   |
+========================================================================================================================
+ERR13193944_contigs      | 97.951    | 1.140       | 108       | 8004      | 273       | -         | -         |
+ERR13193945_contigs      | 97.113    | 1.201       | 132       | 7696      | 494       | -         | -         |
+ERR13194057_contigs      | 97.999    | 1.002       | 83        | 8010      | 242       | -         | -         |

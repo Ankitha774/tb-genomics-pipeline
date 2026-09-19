@@ -1,0 +1,10 @@
+Contig	Total_length	Unaligned_length	Unaligned_type	Unaligned_parts
+NODE_21_length_64592_cov_30.406123	64592	700	partial	51745-52444
+NODE_82_length_16610_cov_36.057037	16610	1677	partial	251-462,614-2078
+NODE_95_length_11373_cov_33.581533	11373	6884	partial	1-6884
+NODE_123_length_4760_cov_30.767243	4760	748	partial	4013-4760
+NODE_135_length_3273_cov_20.577910	3273	1670	partial	1-904,1357-1376,2059-2804
+NODE_179_length_587_cov_0.909804	587	587	full	1-587
+NODE_182_length_545_cov_0.720085	545	545	full	1-545
+NODE_183_length_534_cov_0.814004	534	534	full	1-534
+NODE_184_length_509_cov_1.208333	509	509	full	1-509
