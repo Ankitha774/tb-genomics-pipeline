@@ -1,0 +1,148 @@
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    lenovo (AVX2, FMA3, 19 GB RAM)
+Command: iqtree -s results/consensus_snponly/core_snps.aln.fasta -st DNA -m GTR+G -bb 1000 -nt AUTO -pre results/phylogeny/tb_tree
+Seed:    570089 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Sep 18 09:40:38 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+
+Reading alignment file results/consensus_snponly/core_snps.aln.fasta ... Fasta format detected
+Reading fasta file: done in 0.000490904 secs using 33% CPU
+Constructing alignment: done in 0.00179911 secs using 1201% CPU
+Alignment has 3 sequences with 2298 columns, 147 distinct patterns
+0 parsimony-informative, 1516 singleton sites, 782 constant sites
+             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 2.28882e-05 secs using 956.8% CPU
+   1  ERR13193944    9.97%    passed     75.03%
+   2  ERR13193945   27.28%    passed     87.28%
+   3  ERR13194057    9.97%    passed     63.83%
+****  TOTAL         15.74%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 6.69956e-05 secs using 998.6% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 570089)...
+ERROR: It makes no sense to perform bootstrap with less than 4 sequences.
+
+******************************************************
+CHECKPOINT: Resuming analysis from results/phylogeny/tb_tree.ckp.gz
+
+IQ-TREE version 3.1.3 for Linux x86 64-bit built Jul 26 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    lenovo (AVX2, FMA3, 19 GB RAM)
+Command: iqtree -s results/consensus_snponly/core_snps.aln.fasta -st DNA -m GTR+G -nt AUTO -pre results/phylogeny/tb_tree
+Seed:    43311 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Sep 18 09:41:11 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+
+WARNING: Command-line argument `-nt` differs from checkpoint `-bb`
+WARNING: Command-line argument `AUTO` differs from checkpoint `1000`
+WARNING: Command-line argument `-pre` differs from checkpoint `-nt`
+WARNING: Command-line argument `results/phylogeny/tb_tree` differs from checkpoint `AUTO`
+WARNING: Command-line differs from checkpoint!
+Reading alignment file results/consensus_snponly/core_snps.aln.fasta ... Fasta format detected
+Reading fasta file: done in 0.00049305 secs using 32.86% CPU
+Constructing alignment: done in 0.00175405 secs using 1001% CPU
+Alignment has 3 sequences with 2298 columns, 147 distinct patterns
+0 parsimony-informative, 1516 singleton sites, 782 constant sites
+             Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.31538e-05 secs using 929.2% CPU
+   1  ERR13193944    9.97%    passed     75.03%
+   2  ERR13193945   27.28%    passed     87.28%
+   3  ERR13194057    9.97%    passed     63.83%
+****  TOTAL         15.74%  0 sequences failed composition chi2 test (p-value<5%; df=3)
+Checking for duplicate sequences: done in 1.88351e-05 secs using 918.5% CPU
+
+CHECKPOINT: Initial tree restored
+
+NOTE: 0 MB RAM (0 GB) is required!
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+33329 trees examined
+Threads: 1 / Time: 12.000 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -6900
+Threads: 2 / Time: 12.893 sec / Speedup: 0.931 / Efficiency: 47% / LogL: -6900
+Determining AUTO threadcount: done in 24.8967 secs using 159.9% CPU
+BEST NUMBER OF THREADS: 1
+
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -6963.192
+2. Current log-likelihood: -6699.607
+3. Current log-likelihood: -6646.907
+4. Current log-likelihood: -6621.460
+5. Current log-likelihood: -6598.747
+6. Current log-likelihood: -6582.270
+7. Current log-likelihood: -6579.892
+8. Current log-likelihood: -6579.371
+9. Current log-likelihood: -6579.260
+Optimal log-likelihood: -6579.220
+Rate parameters:  A-C: 1.45045  A-G: 12.40340  A-T: 0.00010  C-G: 3.02029  C-T: 13.77387  G-T: 1.00000
+Warning! Some parameters hit the boundaries
+Base frequencies:  A: 0.214  C: 0.281  G: 0.297  T: 0.208
+Gamma shape alpha: 998.021
+Parameters optimization took 9 rounds (0.015 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 6.29425e-05 secs using 187.5% CPU
+Computing ML distances took 0.001101 sec (of wall-clock time) 0.001401 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 2.59876e-05 secs
+Constructing RapidNJ tree: done in 1.90735e-06 secs
+Computing RapidNJ tree took 0.000961 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -6579.221
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 99 parsimony trees... 0.009 second
+Current best score: -6579.220
+
+Do NNI search on 1 best initial trees
+Finish initializing candidate tree set (1)
+Current best tree score: -6579.220 / CPU time: 0.014
+Number of iterations: 1
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 10 / LogL: -6579.220 / Time: 0h:0m:24s
+Iteration 20 / LogL: -6579.220 / Time: 0h:0m:24s
+Iteration 30 / LogL: -6579.220 / Time: 0h:0m:24s (0h:1m:0s left)
+Iteration 40 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:38s left)
+Iteration 50 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:25s left)
+Iteration 60 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:16s left)
+Iteration 70 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:10s left)
+Iteration 80 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:6s left)
+Iteration 90 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:2s left)
+Iteration 100 / LogL: -6579.220 / Time: 0h:0m:24s (0h:0m:0s left)
+TREE SEARCH COMPLETED AFTER 101 ITERATIONS / Time: 0h:0m:24s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -6579.220
+Optimal log-likelihood: -6579.219
+Rate parameters:  A-C: 1.44921  A-G: 12.39853  A-T: 0.00010  C-G: 3.00921  C-T: 13.76852  G-T: 1.00000
+Warning! Some parameters hit the boundaries
+Base frequencies:  A: 0.214  C: 0.281  G: 0.297  T: 0.208
+Gamma shape alpha: 998.021
+Parameters optimization took 1 rounds (0.003 sec)
+BEST SCORE FOUND : -6579.219
+Total tree length: 2.030
+
+Total number of iterations: 101
+CPU time used for tree search: 0.028 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.025 sec (0h:0m:0s)
+Total CPU time used: 40.063 sec (0h:0m:40s)
+Total wall-clock time used: 24.989 sec (0h:0m:24s)
+
+Analysis results written to: 
+  IQ-TREE report:                results/phylogeny/tb_tree.iqtree
+  Maximum-likelihood tree:       results/phylogeny/tb_tree.treefile
+  Likelihood distances:          results/phylogeny/tb_tree.mldist
+  Screen log file:               results/phylogeny/tb_tree.log
+
+Date and Time: Fri Sep 18 09:41:36 2026

@@ -1,0 +1,55 @@
+# large databases and references (documented in README, re-downloadable)
+data/bakta_db/
+data/kraken2_db/
+data/raw_data/
+data/trimmed_reads*/
+data/*.fasta.amb
+data/*.fasta.ann
+data/*.fasta.bwt
+data/*.fasta.pac
+data/*.fasta.sa
+data/*.fasta.fai
+data/bcg_reference_YERSINIA_WRONG.fasta.bak
+
+# nextflow internals
+work/
+.nextflow*
+
+# large intermediate results (regeneratable by re-running the pipeline)
+results/raw_data/
+results/trimmed/
+results/mapping/
+results/assembly/
+results/annotation/
+results/annotation_prokka/
+results/kraken2/
+results/consensus/
+results/consensus_snponly/
+results/pangenome/
+results/pangenome_bcg_test/
+results/pangenome_prokka_bcg/
+results/pangenome_relaxed/
+results/fastqc*/
+results/fastp*/
+results/multiqc*/
+results/variants/
+results/variants_filtered/
+results/diva_candidates/
+
+# external cloned repos / scratch
+tbdb/
+vcf/
+
+# leftover manual-run files at repo root
+*.errlog.txt
+tbprofiler.txt
+tbprofiler.variants.csv
+tbprofiler.variants.txt
+
+*.bam
+*.bai
+*.fastq.gz
+*.sam
+results/diva/bcg_db.*
+results/diva/bcg_reference.fasta
+results/diva/*_vs_BCG.tsv

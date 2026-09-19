@@ -1,0 +1,58 @@
+All statistics are based on contigs of size >= 500 bp, unless otherwise noted (e.g., "# contigs (>= 0 bp)" and "Total length (>= 0 bp)" include all contigs).
+
+Assembly                     contigs        
+# contigs (>= 0 bp)          174            
+# contigs (>= 1000 bp)       106            
+# contigs (>= 5000 bp)       79             
+# contigs (>= 10000 bp)      72             
+# contigs (>= 25000 bp)      55             
+# contigs (>= 50000 bp)      33             
+Total length (>= 0 bp)       4382214        
+Total length (>= 1000 bp)    4354700        
+Total length (>= 5000 bp)    4293963        
+Total length (>= 10000 bp)   4246131        
+Total length (>= 25000 bp)   3960530        
+Total length (>= 50000 bp)   3130982        
+# contigs                    126            
+Largest contig               226946         
+Total length                 4369240        
+Reference length             4411532        
+GC (%)                       65.53          
+Reference GC (%)             65.61          
+N50                          79234          
+NG50                         79234          
+N90                          26919          
+NG90                         22948          
+auN                          90302.6        
+auNG                         89436.9        
+L50                          19             
+LG50                         19             
+L90                          54             
+LG90                         56             
+# misassemblies              24             
+# misassembled contigs       19             
+Misassembled contigs length  1381416        
+# local misassemblies        4              
+# scaffold gap ext. mis.     0              
+# scaffold gap loc. mis.     0              
+# unaligned mis. contigs     0              
+# unaligned contigs          0 + 9 part     
+Unaligned length             22422          
+Genome fraction (%)          98.350         
+Duplication ratio            1.001          
+# N's per 100 kbp            0.00           
+# mismatches per 100 kbp     23.21          
+# indels per 100 kbp         3.66           
+# genomic features           8122 + 203 part
+Largest alignment            175871         
+Total aligned length         4343279        
+NA50                         64263          
+NGA50                        64263          
+NA90                         20769          
+NGA90                        19060          
+auNA                         74240.5        
+auNGA                        73528.8        
+LA50                         23             
+LGA50                        23             
+LA90                         65             
+LGA90                        67             
